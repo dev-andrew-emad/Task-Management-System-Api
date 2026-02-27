@@ -1,6 +1,6 @@
 🚀 Task Management System API
 
-A secure and scalable Task Management RESTful API built using ASP.NET Core (.NET 8) following the Onion Architecture pattern.
+A secure and scalable Task Management RESTful API built using ASP.NET Core (.NET 8) following the Onion Architecture pattern
 
 This project demonstrates authentication, authorization, caching, and clean separation of concerns using modern backend development practices.
 
